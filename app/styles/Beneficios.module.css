@@ -1,0 +1,46 @@
+.section {
+  background: black;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 100px;
+}
+
+.box {
+  width: 900px;
+  border: 1px solid #00d8e6;
+  border-radius: 12px;
+  padding: 50px;
+}
+
+.box h2 {
+  color: #00eaff;
+  text-align: center;
+  margin-bottom: 50px;
+  font-weight: bold;
+  font-size: 28px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.item {
+  text-align: center;
+  color: white;
+  max-width: 150px;
+}
+
+.check {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #00eaff;
+  border-radius: 50%;
+  margin: auto auto 15px;
+  color: #00eaff;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
